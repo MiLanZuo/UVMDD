@@ -1,0 +1,4 @@
+pair_id,vis_image,vis_labels,sonar_image,sonar_labels,condition
+V01_005106,Vis/imgs/V01_005106.png,Vis/labels/V01_005106.txt,Sonar/imgs/V01_005106.png,Sonar/labels/V01_005106.txt,both_clear
+V01_004945,Vis/imgs/V01_004945.png,Vis/labels/V01_004945.txt,Sonar/imgs/V01_004945.png,Sonar/labels/V01_004945.txt,visual_only_degraded
+V01_004425,Vis/imgs/V01_004425.png,Vis/labels/V01_004425.txt,Sonar/imgs/V01_004425.png,Sonar/labels/V01_004425.txt,sonar_only_degraded
